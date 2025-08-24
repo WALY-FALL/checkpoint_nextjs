@@ -1,0 +1,102 @@
+body{
+  margin: 0px;
+  padding: 0px;
+}
+
+.container{
+  width: 80%;
+  margin: auto;
+  
+}
+.nav-bar{
+  height: 80px;
+  width: 100%;
+  background-color: black;
+  color: white;
+  display: inline-flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.div-home{
+  width: 500px;
+  margin-left: 20px;
+
+}
+
+.div-link-nav-bar{
+  width: 500px;
+  display: flex;
+  justify-content: space-around;
+ 
+}
+
+.home{
+  color: white;
+  font-size: x-large;
+  text-decoration: none;
+}
+
+.link{
+  color: white;
+  font-size: x-large;
+  text-decoration: none;
+}
+
+.div-container-image{
+  display: flex;
+  margin-top: 20px;
+  
+}
+
+.div-image{
+  width: 80%;
+  
+}
+.photo{
+  height: 400px;
+  width: 400px;
+  border-radius: 100%;
+}
+
+.h1pwf{
+  text-align: center;
+ 
+}
+
+.citation{
+  font-size: xx-large;
+}
+
+.contenu-footer{
+  width: 1200px;
+  margin: 0 auto; /*centrer le div*/
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.bloc-footer{
+  width: 25%;
+}
+
+.icone-reseau{
+  height: 30px;
+  width: 30px;
+
+}
+
+li{
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.p-footer{
+  display: flex;
+  align-items: center;
+  gap: 10px
+  ;
+}
